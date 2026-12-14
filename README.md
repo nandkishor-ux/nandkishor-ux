@@ -1,10 +1,10 @@
 <h1 align="center">Hi 👋, I'm Nand Kishor Kumar</h1>
 
-<h3 align="center">B.Tech CSE (AI & ML) Student | Machine Learning & Python Developer | Greater Noida, India</h3>
+<h3 align="center">B.Tech CSE (AI & ML) Student | Applied AI, GenAI & Machine Learning | India</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=nandkishor-ux&label=Profile%20views&color=blue&style=flat" alt="Profile views" />
-  <a href="https://www.linkedin.com/in/TODO-your-linkedin-handle/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/nandkishor/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:nandkishor0720@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
@@ -13,12 +13,12 @@
 ## 🧠 About Me
 
 - 🎓 B.Tech in Computer Science and Engineering (AI & ML) @ **IILM University** (2023–2027)
-- 🤖 Specializing in **Machine Learning**, predictive modeling and end-to-end AI apps
+- 🤖 Building **Applied AI and GenAI applications** with Python, RAG, LLM routing, NLP, and machine learning
 - 🔬 Experience with **Random Forest**, **GridSearchCV**, **Flask**, **NLP**, **Neural Networks** and **LLM-based systems**
 - 🚀 Built **NeuroRoute**, an adaptive LLM inference router, for the SpectoV National Hackathon (AI Track)
 - 🏆 Bronze Medalist, IIC Startup Contest 2023
 - 📜 Certified in **Tata GenAI Simulation** (Forage, 2025) | Python, Java, C with OOP
-- 🌱 Currently exploring **Deep Learning** and **LLM-based applications**
+- 🌱 Focused on reliable AI systems, evaluation, retrieval quality, and production-minded engineering
 - 📫 Reach me at: [nandkishor0720@gmail.com](mailto:nandkishor0720@gmail.com)
 
 ---
@@ -27,11 +27,11 @@
 
 | Project | Description | Tech | Highlights |
 |---|---|---|---|
-| 🧭 [**NeuroRoute**](https://github.com/nandkishor-ux/NeuroRoute-Self-Optimizing-AI-Inference-Architecture) ([live demo](https://neuro-route-self-optimizing-ai-inference-architectur-ocvmixij5.vercel.app)) | Adaptive LLM inference router that picks the model, tools and verification for each query, and escalates when confidence is low | Python, FastAPI, scikit-learn, React, Groq, Gemini, OpenRouter | 4 routing paths, 98.7% ± 1.4% router accuracy (5-fold CV), 60-question benchmark, independent cross-provider verifier |
-| ⚖️ [**Legal Document Assistant**](https://github.com/nandkishor-ux/legal-Document-Assistant) | RAG assistant that answers questions over legal documents, including scanned PDFs | Python, Qdrant, sentence-transformers, rank-bm25, Groq (gpt-oss-120b), RAGAS, Streamlit, FastAPI, React | Hybrid retrieval (embeddings + BM25) with cross-encoder re-ranking, RAGAS evaluation, OCR for scanned PDFs, Streamlit app deployed |
+| 🧭 [**NeuroRoute**](https://github.com/nandkishor-ux/NeuroRoute-Self-Optimizing-AI-Inference-Architecture) ([live demo](https://neuro-route-self-optimizing-ai-inference-architectur-ocvmixij5.vercel.app)) | Adaptive LLM inference router that picks the model, tools and verification for each query, and escalates when confidence is low | Python, FastAPI, scikit-learn, React, Groq, Gemini, OpenRouter | 98.7% ± 1.4% router-classifier CV accuracy (not end-to-end answer accuracy); 60-question end-to-end benchmark documented in the repo |
+| ⚖️ [**Legal Document Assistant**](https://github.com/nandkishor-ux/legal-Document-Assistant) | RAG assistant that answers questions over legal documents, including scanned PDFs | Python, Qdrant, sentence-transformers, rank-bm25, Groq (gpt-oss-120b), RAGAS, Streamlit, FastAPI, React | Hybrid retrieval (embeddings + BM25), cross-encoder re-ranking, OCR, and a 15-question evaluation (overall answer relevancy 0.7796; partial RAGAS metrics) |
 | 🫀 [**Heart Disease Risk Predictor**](https://github.com/nandkishor-ux/Heart_disease_risk_prediction) | End-to-end web app that predicts heart disease risk | Python, Flask, Random Forest | 85%+ accuracy, AUC = 0.8674 |
 | 🛡️ [**AI-Powered Network Security Forecast System**](https://github.com/nandkishor-ux/AI-powered-network-security-forecast-system) | Full-stack AI system that forecasts network security threats, trained on the CSE-CIC-IDS2018 intrusion dataset | Python, FastAPI, SQLAlchemy, PostgreSQL/SQLite, React, Vite, Tailwind CSS, Scikit-learn, XGBoost, PyTorch, TensorFlow/Keras, Docker | Interactive dashboard (Recharts, React Flow), multiple ML frameworks, Dockerized deployment |
-| 📧 [**Smart Email Reply Generator**](https://github.com/nandkishor-ux/smart-email-reply) | NLP pipeline that classifies email intent and generates context-aware replies | Python, Hugging Face Transformers, DistilBERT, BERT, Streamlit | 7-intent classification, DistilBERT sentiment analysis, Enron dataset |
+| 📧 [**Smart Email Reply Generator**](https://github.com/nandkishor-ux/smart-email-reply) | NLP pipeline that classifies email intent and generates context-aware replies | Python, Hugging Face Transformers, DistilBERT, BERT, Streamlit | Keyword-based 7-intent detection, pretrained DistilBERT sentiment analysis, template-based replies |
 
 ---
 
