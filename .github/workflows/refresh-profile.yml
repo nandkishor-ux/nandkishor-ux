@@ -1,0 +1,36 @@
+name: Refresh public project snapshot
+
+on:
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/refresh_project_pulse.py'
+      - '.github/workflows/refresh-profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: public-project-snapshot
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh from public GitHub metadata
+        run: python3 scripts/refresh_project_pulse.py
+      - name: Commit only if metadata changed
+        run: |
+          if git diff --quiet -- assets/project-pulse.svg; then
+            echo "Public metadata unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/project-pulse.svg
+          git commit -m "Refresh public project snapshot"
+          git push
