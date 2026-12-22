@@ -1,12 +1,18 @@
-# Nand Kishor Kumar
+<p align="center">
+  <img src="./assets/ai-systems-header.svg" alt="Nand Kishor Kumar — Applied AI and Generative AI, LLM systems, Agentic RAG and inference optimization" width="100%" />
+</p>
 
-**Applied AI & GenAI | LLM systems, RAG, inference optimization & model evaluation**
+<p align="center">
+  <a href="https://protfoliome.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F253D?style=for-the-badge&logo=vercel&logoColor=65F2CF" /></a>
+  <a href="https://www.linkedin.com/in/nandkishorkr/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:nandkishor0720@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-233C54?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+## About me
 
 B.Tech Computer Science (AI & ML) · IILM University · Class of 2027 · Greater Noida, India
 
 I build AI applications that go beyond a notebook: retrieval pipelines, adaptive inference, evaluation harnesses, APIs and deployed interfaces. I enjoy investigating why systems fail, fixing the underlying issue and measuring the improvement.
-
-[Portfolio](https://protfoliome.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nandkishorkr/) · [Email](mailto:nandkishor0720@gmail.com)
 
 ---
 
