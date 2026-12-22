@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+  <title id="title">Nand Kishor Kumar — Applied AI and Generative AI</title>
+  <desc id="desc">Dark navy banner with an animated model routing network. LLM systems, agentic RAG, and inference optimization.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071523"/><stop offset="1" stop-color="#0d2340"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#53ffd2"/><stop offset="1" stop-color="#69b4ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9dc7f7" stroke-opacity=".055"/>
+    </pattern>
+    <radialGradient id="halo">
+      <stop stop-color="#54eac6" stop-opacity=".18"/><stop offset="1" stop-color="#54eac6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="1118" height="298" rx="22" fill="url(#bg)" stroke="#26435a" stroke-width="2"/>
+  <rect x="2" y="2" width="1116" height="296" rx="21" fill="url(#grid)"/>
+  <ellipse cx="900" cy="153" rx="225" ry="147" fill="url(#halo)"/>
+  <rect x="48" y="48" width="36" height="4" rx="2" fill="url(#accent)">
+    <animate attributeName="width" values="36;75;36" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="48" y="83" font-size="14" letter-spacing="3" font-weight="700" fill="#57edcb">AI SYSTEMS DEVELOPER</text>
+    <text x="48" y="138" font-size="50" font-weight="700" fill="#f3f8ff">Nand Kishor Kumar</text>
+    <text x="49" y="180" font-size="23" font-weight="600" fill="#94ddff">Applied AI &amp; Generative AI</text>
+    <text x="49" y="215" font-size="18" fill="#b7cadb">LLM systems · Agentic RAG · Inference optimization</text>
+    <text x="49" y="255" font-size="14" fill="#8caac0">B.Tech CSE (AI/ML) · Class of 2027</text>
+  </g>
+  <g stroke="#65d7df" stroke-width="1.5" fill="none" stroke-opacity=".75">
+    <path id="p1" d="M729 150H817L885 77H976"/>
+    <path id="p2" d="M729 150H817H885H976"/>
+    <path id="p3" d="M729 150H817L885 223H976"/>
+  </g>
+  <g fill="#0a2636" stroke="#54ebcb" stroke-width="2">
+    <rect x="670" y="132" width="60" height="36" rx="7"/>
+    <circle cx="817" cy="150" r="13"/>
+    <rect x="976" y="59" width="95" height="36" rx="8"/>
+    <rect x="976" y="132" width="95" height="36" rx="8"/>
+    <rect x="976" y="205" width="95" height="36" rx="8"/>
+  </g>
+  <g fill="#b9eefa" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <text x="700" y="154">QUERY</text><text x="1023" y="81">RETRIEVE</text><text x="1023" y="154">INFER</text><text x="1023" y="227">VERIFY</text>
+    <text x="817" y="186" font-size="11" fill="#8cbaca">ROUTE</text>
+  </g>
+  <g fill="#68ffe0">
+    <circle cx="0" cy="0" r="4"><animateMotion path="M729 150H817L885 77H976" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="0" cy="0" r="4"><animateMotion path="M729 150H976" dur="2.8s" begin="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="0" cy="0" r="4"><animateMotion path="M729 150H817L885 223H976" dur="3.8s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="817" cy="150" r="5"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
