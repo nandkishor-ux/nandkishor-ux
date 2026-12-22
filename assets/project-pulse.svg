@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="453" viewBox="0 0 1120 453" role="img" aria-labelledby="title description">
+<title id="title">Selected public projects — repository snapshot</title>
+<desc id="description">Actual GitHub public repository metadata: 6 selected repositories, 7 stars and 0 forks. Each card shows the project, main language and latest repository push date.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071520"/><stop offset="1" stop-color="#121936"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#c1dafa" stroke-opacity=".07" fill="none"/></pattern></defs>
+<rect x="1" y="1" width="1118" height="451" rx="24" fill="url(#bg)" stroke="#355266"/><rect x="1" y="1" width="1118" height="451" rx="24" fill="url(#grid)"/>
+<g font-family="ui-monospace,Consolas,monospace"><text x="34" y="43" font-size="17" fill="#a6ffe6" letter-spacing="1.5">SELECTED PROJECTS / PUBLIC GITHUB SNAPSHOT</text><text x="1086" y="43" font-size="13" fill="#c2baff" text-anchor="end">6 REPOS · 7 STARS · 0 FORKS</text><text x="34" y="69" font-size="12" fill="#a6bacd">Real repository metadata. Refreshed weekly when changed.</text>
+<g transform="translate(34 96)">
+  <rect width="518" height="96" rx="12" fill="#10263b" stroke="#3b5b75"/>
+  <circle cx="17" cy="19" r="4" fill="#71f4d1"><animate attributeName="opacity" values="1;.45;1" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
+  <text x="29" y="25" fill="#eef9ff" font-family="Arial,sans-serif" font-weight="bold" font-size="19">NeuroRoute</text>
+  <text x="17" y="47" fill="#afc2d8" font-size="13">Adaptive inference / Python</text>
+  <text x="17" y="76" fill="#71f4d1" font-size="11">LAST PUSH  2026-12-14</text>
+  <text x="502" y="76" text-anchor="end" fill="#c2baff" font-size="12">★ 1  ·  forks 0</text>
+</g>
+<g transform="translate(568 96)">
+  <rect width="518" height="96" rx="12" fill="#10263b" stroke="#3b5b75"/>
+  <circle cx="17" cy="19" r="4" fill="#71f4d1"><animate attributeName="opacity" values="1;.45;1" dur="3s" begin="0.27s" repeatCount="indefinite"/></circle>
+  <text x="29" y="25" fill="#eef9ff" font-family="Arial,sans-serif" font-weight="bold" font-size="19">Legal Document Assistant</text>
+  <text x="17" y="47" fill="#afc2d8" font-size="13">Corrective RAG / Python</text>
+  <text x="17" y="76" fill="#71f4d1" font-size="11">LAST PUSH  2026-12-22</text>
+  <text x="502" y="76" text-anchor="end" fill="#c2baff" font-size="12">★ 2  ·  forks 0</text>
+</g>
+<g transform="translate(34 206)">
+  <rect width="518" height="96" rx="12" fill="#10263b" stroke="#3b5b75"/>
+  <circle cx="17" cy="19" r="4" fill="#71f4d1"><animate attributeName="opacity" values="1;.45;1" dur="3s" begin="0.54s" repeatCount="indefinite"/></circle>
+  <text x="29" y="25" fill="#eef9ff" font-family="Arial,sans-serif" font-weight="bold" font-size="19">NetGuard AI</text>
+  <text x="17" y="47" fill="#afc2d8" font-size="13">Security forecasting / Python</text>
+  <text x="17" y="76" fill="#71f4d1" font-size="11">LAST PUSH  2026-12-14</text>
+  <text x="502" y="76" text-anchor="end" fill="#c2baff" font-size="12">★ 1  ·  forks 0</text>
+</g>
+<g transform="translate(568 206)">
+  <rect width="518" height="96" rx="12" fill="#10263b" stroke="#3b5b75"/>
+  <circle cx="17" cy="19" r="4" fill="#71f4d1"><animate attributeName="opacity" values="1;.45;1" dur="3s" begin="0.81s" repeatCount="indefinite"/></circle>
+  <text x="29" y="25" fill="#eef9ff" font-family="Arial,sans-serif" font-weight="bold" font-size="19">Personnel Welfare</text>
+  <text x="17" y="47" fill="#afc2d8" font-size="13">Explainable ML / Jupyter Notebook</text>
+  <text x="17" y="76" fill="#71f4d1" font-size="11">LAST PUSH  2026-12-22</text>
+  <text x="502" y="76" text-anchor="end" fill="#c2baff" font-size="12">★ 1  ·  forks 0</text>
+</g>
+<g transform="translate(34 316)">
+  <rect width="518" height="96" rx="12" fill="#10263b" stroke="#3b5b75"/>
+  <circle cx="17" cy="19" r="4" fill="#71f4d1"><animate attributeName="opacity" values="1;.45;1" dur="3s" begin="1.08s" repeatCount="indefinite"/></circle>
+  <text x="29" y="25" fill="#eef9ff" font-family="Arial,sans-serif" font-weight="bold" font-size="19">Smart Email Reply</text>
+  <text x="17" y="47" fill="#afc2d8" font-size="13">NLP pipeline / Jupyter Notebook</text>
+  <text x="17" y="76" fill="#71f4d1" font-size="11">LAST PUSH  2026-12-22</text>
+  <text x="502" y="76" text-anchor="end" fill="#c2baff" font-size="12">★ 1  ·  forks 0</text>
+</g>
+<g transform="translate(568 316)">
+  <rect width="518" height="96" rx="12" fill="#10263b" stroke="#3b5b75"/>
+  <circle cx="17" cy="19" r="4" fill="#71f4d1"><animate attributeName="opacity" values="1;.45;1" dur="3s" begin="1.35s" repeatCount="indefinite"/></circle>
+  <text x="29" y="25" fill="#eef9ff" font-family="Arial,sans-serif" font-weight="bold" font-size="19">Developer Portfolio</text>
+  <text x="17" y="47" fill="#afc2d8" font-size="13">React / Three.js / JavaScript</text>
+  <text x="17" y="76" fill="#71f4d1" font-size="11">LAST PUSH  2026-12-14</text>
+  <text x="502" y="76" text-anchor="end" fill="#c2baff" font-size="12">★ 1  ·  forks 0</text>
+</g>
+<text x="34" y="438" fill="#a6bacd" font-size="11">PUSH DATES ARE REPOSITORY ACTIVITY, NOT PERSONAL COMMIT OR CONTRIBUTION COUNTS.</text></g></svg>
