@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ai-systems-header.svg" alt="Nand Kishor Kumar — Applied AI and Generative AI, LLM systems, Agentic RAG and inference optimization" width="100%" />
+  <img src="./assets/neural-identity.svg" alt="Nand Kishor Kumar — Applied AI and Generative AI, LLM systems, Agentic RAG and inference optimization" width="100%" />
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <a href="mailto:nandkishor0720@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-233C54?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-## About me
+## Build AI that works beyond the notebook
 
 B.Tech Computer Science (AI & ML) · IILM University · Class of 2027 · Greater Noida, India
 
@@ -21,6 +21,8 @@ I build AI applications that go beyond a notebook: retrieval pipelines, adaptive
 ### [NeuroRoute — adaptive LLM inference architecture](https://github.com/nandkishor-ux/NeuroRoute-Self-Optimizing-AI-Inference-Architecture)
 
 A complexity-aware inference router that chooses between model tiers, retrieval, tools and independent verification, with confidence-based escalation and per-request telemetry.
+
+<p align="center"><a href="https://github.com/nandkishor-ux/NeuroRoute-Self-Optimizing-AI-Inference-Architecture"><img src="./assets/neuro-benchmark.svg" alt="NeuroRoute benchmark: 96.7% accuracy, 49% lower estimated cost and 43% lower average latency on 60 questions" width="100%" /></a></p>
 
 | Controlled 60-question benchmark | NeuroRoute | Fixed Heavy |
 | --- | ---: | ---: |
@@ -56,10 +58,20 @@ Python · Qdrant · BM25 · sentence-transformers · Groq · RAGAS · Streamlit
 
 ## Technologies
 
+<p align="center"><img src="./assets/engineering-stack.svg" alt="Animated AI engineering skill map: retrieval, orchestration, evaluation, serving, frontend and foundations" width="100%" /></p>
+
 - **AI engineering:** LLM orchestration, RAG, GraphRAG, hybrid retrieval, reranking, NLP, model evaluation, FastAPI.
 - **Machine learning:** Python, scikit-learn, Pandas, NumPy, Hugging Face Transformers, deep learning.
 - **Data & deployment:** SQL, Qdrant, Git, Docker, Flask, Streamlit, React, Vite.
 - **Other languages:** Java, C.
+
+## Project activity
+
+<p align="center"><img src="./assets/project-pulse.svg" alt="Public repository snapshot showing six selected projects, their languages, latest push dates, stars and forks" width="100%" /></p>
+
+Updated by a weekly GitHub Actions workflow using public repository metadata; not a personal contribution count.
+
+---
 
 ## Research & achievements
 
