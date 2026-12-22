@@ -1,25 +1,24 @@
 <p align="center">
-  <img src="./assets/neural-identity.svg" alt="Nand Kishor Kumar — Applied AI and Generative AI, LLM systems, Agentic RAG and inference optimization" width="100%" />
+  <img src="./assets/code-pet/identity.svg" alt="Nand Kishor Kumar — Applied AI, LLM systems and Agentic RAG" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://protfoliome.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F253D?style=for-the-badge&logo=vercel&logoColor=65F2CF" /></a>
-  <a href="https://www.linkedin.com/in/nandkishorkr/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:nandkishor0720@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-233C54?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://protfoliome.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-102E3B?style=for-the-badge&logo=vercel&logoColor=FFC17B" /></a>
+  <a href="https://www.linkedin.com/in/nandkishorkr/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-102E3B?style=for-the-badge&logo=linkedin&logoColor=90D5C6" /></a>
+  <a href="mailto:nandkishor0720@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-102E3B?style=for-the-badge&logo=gmail&logoColor=FFC17B" /></a>
 </p>
-
-## Build AI that works beyond the notebook
-
-B.Tech Computer Science (AI & ML) · IILM University · Class of 2027 · Greater Noida, India
-
-I build AI applications that go beyond a notebook: retrieval pipelines, adaptive inference, evaluation harnesses, APIs and deployed interfaces. I enjoy investigating why systems fail, fixing the underlying issue and measuring the improvement.
-
 
 ## My Code Pet
 
 <p align="center"><img src="https://www.gitskins.com/api/section/pet-device?username=nandkishor-ux&amp;mode=dark&amp;v=2026-11-11" alt="My animated Code Pet, powered by my public GitHub contributions" width="100%" /></p>
 
 My pet evolves with my public GitHub activity and rests during quiet periods. [Code Pet by GitSkins](https://www.gitskins.com/templates/code-pet).
+
+## About me
+
+B.Tech Computer Science (AI & ML) · IILM University · Class of 2027 · Greater Noida, India
+
+I build AI applications that go beyond a notebook: retrieval pipelines, adaptive inference, evaluation harnesses, APIs and deployed interfaces. I enjoy investigating why systems fail, fixing the underlying issue and measuring the improvement.
 
 ---
 
@@ -29,7 +28,7 @@ My pet evolves with my public GitHub activity and rests during quiet periods. [C
 
 A complexity-aware inference router that chooses between model tiers, retrieval, tools and independent verification, with confidence-based escalation and per-request telemetry.
 
-<p align="center"><a href="https://github.com/nandkishor-ux/NeuroRoute-Self-Optimizing-AI-Inference-Architecture"><img src="./assets/neuro-benchmark.svg" alt="NeuroRoute benchmark: 96.7% accuracy, 49% lower estimated cost and 43% lower average latency on 60 questions" width="100%" /></a></p>
+<p align="center"><a href="https://github.com/nandkishor-ux/NeuroRoute-Self-Optimizing-AI-Inference-Architecture"><img src="./assets/code-pet/benchmark.svg" alt="NeuroRoute benchmark: 96.7% accuracy, 49% lower estimated cost and 43% lower average latency on 60 questions" width="100%" /></a></p>
 
 | Controlled 60-question benchmark | NeuroRoute | Fixed Heavy |
 | --- | ---: | ---: |
@@ -53,34 +52,57 @@ Python · Qdrant · BM25 · sentence-transformers · Groq · RAGAS · Streamlit
 
 ### More projects
 
-| Project | What I built |
-| --- | --- |
-| [NetGuard AI](https://github.com/nandkishor-ux/AI-powered-network-security-forecast-system) | Network-attack forecasting using temporal ML, anomaly detection and a full-stack security dashboard. |
-| [Personnel Stress & Welfare Monitoring](https://github.com/nandkishor-ux/AI-Based-Predictive-Personnel-Stress-and-Welfare-Monitoring-System) | Explainable ML prototype with leakage checks and model comparison; evaluated on proxy data, not validated for real personnel decisions. |
-| [Smart Email Reply](https://github.com/nandkishor-ux/smart-email-reply) | Rule-based intent classification, DistilBERT sentiment analysis and context-aware template suggestions. [Demo](https://huggingface.co/spaces/nandkishor-ux/smart-email-reply) |
-| [3D Developer Portfolio](https://github.com/nandkishor-ux/nandkishor_protfolio) | Interactive, responsive portfolio built with React, Three.js and Vite. [Live site](https://protfoliome.vercel.app) |
-| [Heart Disease Risk Predictor](https://github.com/nandkishor-ux/Heart_disease_risk_prediction) | Educational ML project comparing classifiers and serving predictions through Streamlit; not a clinical diagnostic tool. |
+<p align="center">
+  <a href="https://github.com/nandkishor-ux/AI-powered-network-security-forecast-system"><img src="./assets/code-pet/netguard.svg" width="49%" alt="NetGuard AI: Network-attack forecasting using temporal ML, anomaly detection and a full-stack security dashboard." /></a>
+  <a href="https://github.com/nandkishor-ux/AI-Based-Predictive-Personnel-Stress-and-Welfare-Monitoring-System"><img src="./assets/code-pet/welfare.svg" width="49%" alt="Personnel Stress &amp; Welfare Monitoring: Explainable ML prototype with leakage checks and model comparison; evaluated on proxy data, not validated for real personnel decisions." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/nandkishor-ux/smart-email-reply"><img src="./assets/code-pet/smart-email.svg" width="49%" alt="Smart Email Reply: Rule-based intent classification, DistilBERT sentiment analysis and context-aware template suggestions." /></a>
+  <a href="https://github.com/nandkishor-ux/nandkishor_protfolio"><img src="./assets/code-pet/portfolio.svg" width="49%" alt="3D Developer Portfolio: Interactive, responsive portfolio built with React, Three.js and Vite." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/nandkishor-ux/Heart_disease_risk_prediction"><img src="./assets/code-pet/heart.svg" width="49%" alt="Heart Disease Risk Predictor: Educational ML project comparing classifiers and serving predictions through Streamlit; not a clinical diagnostic tool." /></a>
+</p>
+
+[Smart Email Reply live demo](https://huggingface.co/spaces/nandkishor-ux/smart-email-reply) · [3D Developer Portfolio live site](https://protfoliome.vercel.app)
+
+<details>
+<summary>Project descriptions and links</summary>
+
+- **[NetGuard AI](https://github.com/nandkishor-ux/AI-powered-network-security-forecast-system)** — Network-attack forecasting using temporal ML, anomaly detection and a full-stack security dashboard.
+- **[Personnel Stress & Welfare Monitoring](https://github.com/nandkishor-ux/AI-Based-Predictive-Personnel-Stress-and-Welfare-Monitoring-System)** — Explainable ML prototype with leakage checks and model comparison; evaluated on proxy data, not validated for real personnel decisions.
+- **[Smart Email Reply](https://github.com/nandkishor-ux/smart-email-reply)** — Rule-based intent classification, DistilBERT sentiment analysis and context-aware template suggestions. [Live demo](https://huggingface.co/spaces/nandkishor-ux/smart-email-reply).
+- **[3D Developer Portfolio](https://github.com/nandkishor-ux/nandkishor_protfolio)** — Interactive, responsive portfolio built with React, Three.js and Vite. [Live demo](https://protfoliome.vercel.app).
+- **[Heart Disease Risk Predictor](https://github.com/nandkishor-ux/Heart_disease_risk_prediction)** — Educational ML project comparing classifiers and serving predictions through Streamlit; not a clinical diagnostic tool.
+
+</details>
 
 ---
 
-## Technologies
+## Engineering inventory
 
-<p align="center"><img src="./assets/engineering-stack.svg" alt="Animated AI engineering skill map: retrieval, orchestration, evaluation, serving, frontend and foundations" width="100%" /></p>
+<p align="center"><img src="./assets/code-pet/skills.svg" alt="Animated engineering inventory: AI engineering, machine learning, data and deployment, and other languages" width="100%" /></p>
 
 - **AI engineering:** LLM orchestration, RAG, GraphRAG, hybrid retrieval, reranking, NLP, model evaluation, FastAPI.
 - **Machine learning:** Python, scikit-learn, Pandas, NumPy, Hugging Face Transformers, deep learning.
 - **Data & deployment:** SQL, Qdrant, Git, Docker, Flask, Streamlit, React, Vite.
 - **Other languages:** Java, C.
 
-## Project activity
+## Code Pet activity
+<p align="center"><img src="https://www.gitskins.com/api/section/pet-log?username=nandkishor-ux&amp;mode=dark&amp;v=2026-11-11" alt="Code Pet contribution history, active weeks and streak from my public GitHub profile" width="100%" /></p>
 
-<p align="center"><img src="./assets/project-pulse.svg" alt="Public repository snapshot showing six selected projects, their languages, latest push dates, stars and forks" width="100%" /></p>
+Live contribution card hosted and refreshed by GitSkins.
+
+<details>
+<summary>Public project activity snapshot</summary>
+
+<p align="center"><img src="./assets/project-pulse.svg" alt="Public repository snapshot: six selected projects, languages, latest push dates, stars and forks" width="100%" /></p>
 
 Updated by a weekly GitHub Actions workflow using public repository metadata; not a personal contribution count.
 
-<p align="center"><img src="https://www.gitskins.com/api/section/pet-log?username=nandkishor-ux&amp;mode=dark&amp;v=2026-11-11" alt="Code Pet contribution history, active weeks and streak from my public GitHub profile" width="100%" /></p>
-
-The contribution card is hosted and refreshed by GitSkins.
+</details>
 
 ---
 
