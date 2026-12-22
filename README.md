@@ -50,7 +50,7 @@ Python · Qdrant · BM25 · sentence-transformers · Groq · RAGAS · Streamlit
 | [Personnel Stress & Welfare Monitoring](https://github.com/nandkishor-ux/AI-Based-Predictive-Personnel-Stress-and-Welfare-Monitoring-System) | Explainable ML prototype with leakage checks and model comparison; evaluated on proxy data, not validated for real personnel decisions. |
 | [Smart Email Reply](https://github.com/nandkishor-ux/smart-email-reply) | Rule-based intent classification, DistilBERT sentiment analysis and context-aware template suggestions. [Demo](https://huggingface.co/spaces/nandkishor-ux/smart-email-reply) |
 | [3D Developer Portfolio](https://github.com/nandkishor-ux/nandkishor_protfolio) | Interactive, responsive portfolio built with React, Three.js and Vite. [Live site](https://protfoliome.vercel.app) |
-| [Heart Disease Risk Predictor](https://github.com/nandkishor-ux/Heart_disease_risk_prediction) | Educational ML project comparing classifiers and serving predictions through Flask; not a clinical diagnostic tool. |
+| [Heart Disease Risk Predictor](https://github.com/nandkishor-ux/Heart_disease_risk_prediction) | Educational ML project comparing classifiers and serving predictions through Streamlit; not a clinical diagnostic tool. |
 
 ---
 
