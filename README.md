@@ -14,6 +14,13 @@ B.Tech Computer Science (AI & ML) · IILM University · Class of 2027 · Greater
 
 I build AI applications that go beyond a notebook: retrieval pipelines, adaptive inference, evaluation harnesses, APIs and deployed interfaces. I enjoy investigating why systems fail, fixing the underlying issue and measuring the improvement.
 
+
+## My Code Pet
+
+<p align="center"><img src="https://www.gitskins.com/api/section/pet-device?username=nandkishor-ux&amp;mode=dark&amp;v=2026-11-11" alt="My animated Code Pet, powered by my public GitHub contributions" width="100%" /></p>
+
+My pet evolves with my public GitHub activity and rests during quiet periods. [Code Pet by GitSkins](https://www.gitskins.com/templates/code-pet).
+
 ---
 
 ## Selected engineering projects
@@ -70,6 +77,10 @@ Python · Qdrant · BM25 · sentence-transformers · Groq · RAGAS · Streamlit
 <p align="center"><img src="./assets/project-pulse.svg" alt="Public repository snapshot showing six selected projects, their languages, latest push dates, stars and forks" width="100%" /></p>
 
 Updated by a weekly GitHub Actions workflow using public repository metadata; not a personal contribution count.
+
+<p align="center"><img src="https://www.gitskins.com/api/section/pet-log?username=nandkishor-ux&amp;mode=dark&amp;v=2026-11-11" alt="Code Pet contribution history, active weeks and streak from my public GitHub profile" width="100%" /></p>
+
+The contribution card is hosted and refreshed by GitSkins.
 
 ---
 
