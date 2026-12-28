@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://protfoliome.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-102E3B?style=for-the-badge&logo=vercel&logoColor=FFC17B" /></a>
+  <a href="https://nandkishor-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-102E3B?style=for-the-badge&logo=vercel&logoColor=FFC17B" /></a>
   <a href="https://www.linkedin.com/in/nandkishorkr/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-102E3B?style=for-the-badge&logo=linkedin&logoColor=90D5C6" /></a>
   <a href="mailto:nandkishor0720@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-102E3B?style=for-the-badge&logo=gmail&logoColor=FFC17B" /></a>
 </p>
@@ -63,14 +63,14 @@ Python · Qdrant · BM25 · sentence-transformers · Groq · RAGAS · Streamlit
 
 <p align="center">
   <a href="https://github.com/nandkishor-ux/smart-email-reply"><img src="./assets/code-pet/smart-email.svg" width="49%" alt="Smart Email Reply: Rule-based intent classification, DistilBERT sentiment analysis and context-aware template suggestions." /></a>
-  <a href="https://github.com/nandkishor-ux/nandkishor_protfolio"><img src="./assets/code-pet/portfolio.svg" width="49%" alt="3D Developer Portfolio: Interactive, responsive portfolio built with React, Three.js and Vite." /></a>
+  <a href="https://github.com/nandkishor-ux/nandkishor-portfolio"><img src="./assets/code-pet/portfolio.svg" width="49%" alt="3D Developer Portfolio: Interactive, responsive portfolio built with React, Three.js and Vite." /></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/nandkishor-ux/Heart_disease_risk_prediction"><img src="./assets/code-pet/heart.svg" width="49%" alt="Heart Disease Risk Predictor: Educational ML project comparing classifiers and serving predictions through Streamlit; not a clinical diagnostic tool." /></a>
 </p>
 
-[Smart Email Reply live demo](https://huggingface.co/spaces/nandkishor-ux/smart-email-reply) · [3D Developer Portfolio live site](https://protfoliome.vercel.app)
+[Smart Email Reply live demo](https://huggingface.co/spaces/nandkishor-ux/smart-email-reply) · [3D Developer Portfolio live site](https://nandkishor-portfolio.vercel.app/)
 
 <details>
 <summary>Project descriptions and links</summary>
@@ -78,7 +78,7 @@ Python · Qdrant · BM25 · sentence-transformers · Groq · RAGAS · Streamlit
 - **[NetGuard AI](https://github.com/nandkishor-ux/AI-powered-network-security-forecast-system)** — Network-attack forecasting using temporal ML, anomaly detection and a full-stack security dashboard.
 - **[Personnel Stress & Welfare Monitoring](https://github.com/nandkishor-ux/AI-Based-Predictive-Personnel-Stress-and-Welfare-Monitoring-System)** — Explainable ML prototype with leakage checks and model comparison; evaluated on proxy data, not validated for real personnel decisions.
 - **[Smart Email Reply](https://github.com/nandkishor-ux/smart-email-reply)** — Rule-based intent classification, DistilBERT sentiment analysis and context-aware template suggestions. [Live demo](https://huggingface.co/spaces/nandkishor-ux/smart-email-reply).
-- **[3D Developer Portfolio](https://github.com/nandkishor-ux/nandkishor_protfolio)** — Interactive, responsive portfolio built with React, Three.js and Vite. [Live demo](https://protfoliome.vercel.app).
+- **[3D Developer Portfolio](https://github.com/nandkishor-ux/nandkishor-portfolio)** — Interactive, responsive portfolio built with React, Three.js and Vite. [Live demo](https://nandkishor-portfolio.vercel.app/).
 - **[Heart Disease Risk Predictor](https://github.com/nandkishor-ux/Heart_disease_risk_prediction)** — Educational ML project comparing classifiers and serving predictions through Streamlit; not a clinical diagnostic tool.
 
 </details>
